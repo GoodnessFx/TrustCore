@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { motion, AnimatePresence } from 'motion/react';
+import { motion, AnimatePresence } from 'framer-motion';
 import { Shield, Lock, CheckCircle, Upload, Wallet, ArrowRight, Zap, Eye, Users, Menu, BarChart3, Puzzle, Palette, Users2, FileText } from 'lucide-react';
 import { Button } from './components/ui/button';
 import { Card } from './components/ui/card';

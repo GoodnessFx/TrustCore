@@ -1,5 +1,5 @@
 import React, { useState, useEffect } from 'react';
-import { motion } from 'motion/react';
+import { motion } from 'framer-motion';
 import { CheckCircle, Clock, AlertCircle, MessageSquare, Shield, Zap } from 'lucide-react';
 import { Button } from './ui/button';
 import { Card } from './ui/card';
