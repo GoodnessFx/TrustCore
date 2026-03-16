@@ -182,7 +182,7 @@ export function ComplianceTools() {
       >
         <div className="flex justify-between items-center mb-8">
           <div>
-            <h1 className="text-4xl mb-2">Compliance & Regulatory Tools</h1>
+            <h1 className="text-3xl md:text-4xl mb-2">Compliance & Regulatory Tools</h1>
             <p className="text-gray-400">Ensure adherence to global regulations and standards</p>
           </div>
           <div className="flex items-center space-x-4">

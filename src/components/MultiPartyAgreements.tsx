@@ -193,7 +193,7 @@ export function MultiPartyAgreements() {
       >
         <div className="flex justify-between items-center mb-8">
           <div>
-            <h1 className="text-4xl mb-2">Multi-Party Agreements</h1>
+            <h1 className="text-3xl md:text-4xl mb-2">Multi-Party Agreements</h1>
             <p className="text-gray-400">Manage complex agreements with multiple stakeholders</p>
           </div>
           <Button className="bg-purple-600 hover:bg-purple-700">

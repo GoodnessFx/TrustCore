@@ -63,7 +63,7 @@ export function ConfirmationRelease({ transaction, onConfirm }: ConfirmationRele
               <Trophy className="h-20 w-20 text-green-400 mx-auto mb-6" />
             </motion.div>
             
-            <h1 className="text-4xl mb-4 text-green-300">Transaction Complete!</h1>
+            <h1 className="text-3xl md:text-4xl mb-4 text-green-300">Transaction Complete!</h1>
             <p className="text-xl text-gray-300 mb-8">
               Funds have been successfully released to both parties
             </p>
@@ -116,7 +116,7 @@ export function ConfirmationRelease({ transaction, onConfirm }: ConfirmationRele
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
       >
-        <h1 className="text-4xl mb-2">Confirmation & Release</h1>
+        <h1 className="text-3xl md:text-4xl mb-2">Confirmation & Release</h1>
         <p className="text-gray-400 mb-8">Final step: confirm completion and release funds</p>
       </motion.div>
 

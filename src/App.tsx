@@ -119,10 +119,10 @@ export default function App() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 0.2 }}
         >
-          <h1 className="text-6xl mb-6 bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
+          <h1 className="text-4xl md:text-6xl mb-6 bg-gradient-to-r from-purple-400 to-pink-400 bg-clip-text text-transparent">
             VERIFY ANYTHING, TRADE ANYTHING
           </h1>
-          <h2 className="text-4xl mb-8 text-gray-300">
+          <h2 className="text-3xl md:text-4xl mb-8 text-gray-300">
             TRUST NO ONE
           </h2>
           <p className="text-xl text-gray-400 mb-12 max-w-2xl mx-auto">
@@ -203,7 +203,7 @@ export default function App() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6 }}
         >
-          <h1 className="text-4xl mb-2">TrustCore Dashboard</h1>
+          <h1 className="text-3xl md:text-4xl mb-2">TrustCore Dashboard</h1>
           <p className="text-gray-400 mb-8">Your universal platform for trustless agreements</p>
 
           {/* Quick Actions Grid */}

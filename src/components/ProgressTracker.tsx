@@ -118,7 +118,7 @@ export function ProgressTracker({ transaction, onNext }: ProgressTrackerProps) {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
       >
-        <h1 className="text-4xl mb-2">Progress Tracking</h1>
+        <h1 className="text-3xl md:text-4xl mb-2">Progress Tracking</h1>
         <p className="text-gray-400 mb-8">Monitor your transaction in real-time</p>
       </motion.div>
 

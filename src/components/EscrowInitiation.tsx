@@ -65,7 +65,7 @@ export function EscrowInitiation({ agreement, onNext }: EscrowInitiationProps) {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
       >
-        <h1 className="text-4xl mb-2">Initialize Escrow</h1>
+        <h1 className="text-3xl md:text-4xl mb-2">Initialize Escrow</h1>
         <p className="text-gray-400 mb-8">Deploy smart contract and lock funds</p>
       </motion.div>
 

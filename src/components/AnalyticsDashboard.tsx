@@ -97,7 +97,7 @@ export function AnalyticsDashboard({ userRole }: AnalyticsDashboardProps) {
       >
         <div className="flex justify-between items-center mb-8">
           <div>
-            <h1 className="text-4xl mb-2">Analytics Dashboard</h1>
+            <h1 className="text-3xl md:text-4xl mb-2">Analytics Dashboard</h1>
             <p className="text-gray-400">
               {userRole === 'platform' ? 'Platform-wide insights and metrics' : 'Your transaction analytics and insights'}
             </p>

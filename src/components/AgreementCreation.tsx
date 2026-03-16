@@ -61,7 +61,7 @@ export function AgreementCreation({ onNext }: AgreementCreationProps) {
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
       >
-        <h1 className="text-4xl mb-2">Create Agreement</h1>
+        <h1 className="text-3xl md:text-4xl mb-2">Create Agreement</h1>
         <p className="text-gray-400 mb-8">Define the terms of your transaction</p>
       </motion.div>
 

@@ -150,7 +150,7 @@ export function TemplateLibrary({ onSelectTemplate, onClose }: TemplateLibraryPr
       >
         <div className="flex justify-between items-center mb-8">
           <div>
-            <h1 className="text-4xl mb-2">Template Library</h1>
+            <h1 className="text-3xl md:text-4xl mb-2">Template Library</h1>
             <p className="text-gray-400">Choose from industry-tested agreement templates</p>
           </div>
           <Button variant="outline" onClick={onClose} className="border-slate-600 text-gray-300">

@@ -163,7 +163,7 @@ export function VerificationUpload({ transaction, onNext }: VerificationUploadPr
         animate={{ opacity: 1, y: 0 }}
         transition={{ duration: 0.6 }}
       >
-        <h1 className="text-4xl mb-2">Verification Upload</h1>
+        <h1 className="text-3xl md:text-4xl mb-2">Verification Upload</h1>
         <p className="text-gray-400 mb-8">Upload documents to verify agreement completion</p>
       </motion.div>
 

@@ -162,7 +162,7 @@ export function APIDocumentation() {
         transition={{ duration: 0.6 }}
       >
         <div className="mb-8">
-          <h1 className="text-4xl mb-2">API Documentation</h1>
+          <h1 className="text-3xl md:text-4xl mb-2">API Documentation</h1>
           <p className="text-gray-400">Integrate TrustCore into your applications</p>
         </div>
 

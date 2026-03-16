@@ -148,7 +148,7 @@ ${brandSettings.customCSS}
       >
         <div className="flex justify-between items-center mb-8">
           <div>
-            <h1 className="text-4xl mb-2">White Label Customization</h1>
+            <h1 className="text-3xl md:text-4xl mb-2">White Label Customization</h1>
             <p className="text-gray-400">Customize TrustCore to match your brand identity</p>
           </div>
           <div className="flex space-x-2">
